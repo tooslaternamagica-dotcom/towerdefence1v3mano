@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Tower Defence - Mini</title>
+    <link rel="stylesheet" href="towerdefence-style.css">
+</head>
+<body>
+    <div class="layout">
+        <div class="sidebar">
+            <div class="top">
+                <div>Money: <span id="money">100</span></div>
+                <div>Wave: <span id="wave">0</span></div>
+                <div>Lives: <span id="lives">10</span></div>
+            </div>
+            <div class="left">
+                <button id="place-basic">Place Basic (50)</button>
+                <button id="place-slow">Place Slow (70)</button>
+                <button id="place-splash">Place Splash (100)</button>
+                <button id="place-minigun">Place Minigun (120)</button>
+                <button id="place-pirate">Place Pirate Ship (80)</button>
+                <button id="place-banana">Place Banana Farm (150)</button>
+                <button id="place-collector">Place Banana Collector (500)</button>
+                <button id="place-missile">Place Missile Launcher (400)</button>
+                <hr>
+                <div>Selected turret: <span id="selected">None</span></div>
+                <div id="turret-info"></div>
+                <div id="upgrade-panel" style="margin-top:8px; display:none">
+                    <div>Upgrade paths:</div>
+                    <button id="upgrade-speed">Speed</button>
+                    <button id="upgrade-range">Range</button>
+                    <button id="upgrade-damage">Damage</button>
+                    <button id="lock-target" style="display:none; margin-top:6px">Lock Target</button>
+                </div>
+            </div>
+        </div>
+        <div class="canvas-wrap">
+            <canvas id="game" width="800" height="500"></canvas>
+        </div>
+    </div>
+
+    <script src="towerdefence-game.js"></script>
+</body>
+</html>
